@@ -1,0 +1,55 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    color: cornflowerblue;
+    font-family: sans-serif;
+    text-align: center;
+}
+header, h1 {
+    color: white;
+    background-color: darkblue;
+    padding: 10px;
+}
+nav, footer {
+    background-color: lightgray;
+    padding: 10px;
+}
+a {
+    color: darkblue;
+    padding: 2px;
+}
+a:hover {
+    color: blue;
+    background-color: rgb(200, 50, 200, 0.2);
+    border-radius: 5px;
+    border: 1px dotted darkblue;
+    cursor: pointer;
+}
+main {
+    background-color: white;
+}
+div {
+    padding: 15px;
+    color: #6a5acd;
+}
+#About {
+    background-color: lightblue;
+}
+#Education {
+    background-color: lightgreen;
+}
+#Skills {
+    background-color: lightyellow;
+}
+#Contacts {
+    background-color: lightcoral;
+}
+h2 {
+    color: inherit;
+}
+ul{
+    list-style: none;
+}
+li {
+    color: hsl(80, 100%, 30%);
+}
